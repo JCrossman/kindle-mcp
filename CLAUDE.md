@@ -176,6 +176,14 @@ everything else (other installs, tools, settings, how the notebook is read, buil
 - 1.3.5 (2026-10-12, #8 and #9): `kindle_get_themes`, MCP SDK 1.32, the vault-text and untrusted-content hardening.
   Recorded afterwards: tests and the bundle self-test (18 tools, 2 prompts) pass on `main`, and on 2026-10-23 every
   commit, PR, comment, review and both release bundles scanned clean.
+- 1.4.0 (2026-12-02, #28-#43): the code review and AI-security work. Notes Claude writes and Kindle text are inert in
+  Obsidian (no image or HTML loads or runs, frontmatter included), Claude's drafts are marked `ai-generated` and kept
+  out of its own context, the routine sticks to the Kindle tools and web search, logs count instead of naming books,
+  and tests run isolated from the developer's data. Checked: 171 tests with the real-browser ones on Chromium, the
+  bundle self-test (18 tools, 2 prompts), `npm audit` clean for shipped dependencies, five clean runs of the
+  prompt-injection eval (the first, before the frontmatter fix, caught book metadata copied raw into frontmatter),
+  and a headless run with the cron example's flags seeing only WebSearch and the Kindle tools. Not yet checked
+  live: the updated routine in the Desktop Code tab.
 
 ## Next
 1. Streamable HTTP transport behind a token, for web and mobile clients.
