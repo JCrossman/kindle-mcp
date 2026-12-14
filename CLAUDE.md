@@ -189,6 +189,8 @@ everything else (other installs, tools, settings, how the notebook is read, buil
   results report under `vault`, a vault is any folder holding .md notes (or an empty one, not the home folder or
   disk root), and a top-level `Templates` folder is always left out of linking. Readers re-enter the vault once.
   Checked: 171 tests, typecheck, the bundle self-test (18 tools, 2 prompts), privacy check.
+- 2.0.1 (2026-12-13): a re-release of 2.0.0 under a fresh repository history, with no code changes. The
+  v2.0.0 tag name stays reserved by the earlier repository's immutable release.
 
 ## Next
 1. Streamable HTTP transport behind a token, for web and mobile clients.
