@@ -43,7 +43,7 @@ export const COMMANDS: CommandSpec[] = [
     argRequired: false,
     meaning: "I want to write about this. The rest of the note is the angle.",
     doneBy: "agent",
-    result: "Claude drafts a post angle and saves it as a note in `Posts/`, linked to the highlight.",
+    result: "Your AI drafts a post angle and saves it as a note in `Posts/`, linked to the highlight.",
     action:
       "Draft a post angle: one claim, 2 to 4 quotes cited by book title and location (this highlight plus " +
       "related ones from kindle_get_command_context), and the tension with something else the reader has read. " +
@@ -56,11 +56,11 @@ export const COMMANDS: CommandSpec[] = [
     argRequired: false,
     meaning: "Go find out more about this. The rest of the note is the question.",
     doneBy: "agent",
-    result: "Claude researches it (web search when it has it) and saves a note with sources in `Research/`.",
+    result: "Your AI researches it (web search when it has it) and saves a note with sources in `Research/`.",
     action:
       "Do the research. With web search available: find 3 to 5 sources, summarise them, say where they agree " +
       "or disagree with the highlight, and list them under a `## Sources` heading, one link each; say what you " +
-      "could not confirm. Notes Claude wrote earlier are never sources. Always add the related highlights from the " +
+      "could not confirm. Notes the AI wrote earlier are never sources. Always add the related highlights from the " +
       "store and link the related notes from kindle_get_command_context where they fit. Without a web tool: write " +
       "the three sharpest questions and state plainly that no research was performed. Save it with " +
       "kindle_complete_command.",
@@ -116,7 +116,7 @@ export const UNKNOWN_ACTION =
 const OTHER_TAG = "any other `@word`";
 const OTHER_RESULT =
   "The quote and note under `From Kindle` in your note named or aliased `word`, or the note you named for it once. " +
-  "No such note, or two: `Inbox/Unrouted.md`, and Claude asks you where it goes.";
+  "No such note, or two: `Inbox/Unrouted.md`, and your AI asks you where it goes.";
 
 export interface Command {
   tag: string;
@@ -194,7 +194,7 @@ export function parseCommands(note: string | null | undefined): { commands: Comm
 
 const argLabel = (c: CommandSpec): string =>
   (c.arg === "none" ? "none" : c.arg === "word" ? "one word" : "rest of line") + (c.argRequired ? ", required" : "");
-const doneByLabel = (c: CommandSpec): string => (c.doneBy === "sync" ? "the sync" : "Claude");
+const doneByLabel = (c: CommandSpec): string => (c.doneBy === "sync" ? "the sync" : "your AI");
 
 /** Markdown table of the supported commands for people: the README carries it verbatim. */
 export function commandsTable(): string {
