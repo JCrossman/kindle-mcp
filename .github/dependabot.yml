@@ -1,0 +1,19 @@
+# Weekly dependency updates. Actions are pinned to commit SHAs in the workflows; Dependabot keeps
+# both the SHA and the version comment current.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # The project supports Node 22 and newer (package.json engines), so its types stay on Node 22.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

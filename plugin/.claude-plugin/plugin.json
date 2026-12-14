@@ -1,0 +1,21 @@
+{
+  "name": "kindle",
+  "version": "2.0.0",
+  "description": "Your Kindle highlights and notes as tools for Claude, and a notes vault that keeps itself linked: the kindle-mcp server, plus skills to set it up, sync on a schedule, carry out @commands and write a weekly brief.",
+  "author": {
+    "name": "Jeremy Crossman",
+    "url": "https://github.com/JCrossman"
+  },
+  "homepage": "https://github.com/JCrossman/kindle-mcp",
+  "repository": "https://github.com/JCrossman/kindle-mcp",
+  "license": "MIT",
+  "keywords": [
+    "kindle",
+    "highlights",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "markdown"
+  ],
+  "mcpServers": "https://github.com/JCrossman/kindle-mcp/releases/download/v2.0.0/kindle-mcp-server-2.0.0.mcpb"
+}
